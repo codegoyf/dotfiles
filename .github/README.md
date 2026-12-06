@@ -4,10 +4,15 @@ Personal dotfiles for my own macOS setup, managed with [yadm](https://yadm.io/).
 
 ## Quick start
 
+On a fresh Mac, nothing needs to be installed first:
+
 ```sh
-yadm clone https://github.com/codegoyf/dotfiles.git
-yadm bootstrap
+xcode-select --install   # git; wait for the dialog to finish
+curl -fLo /tmp/yadm https://github.com/yadm-dev/yadm/raw/master/yadm && chmod a+x /tmp/yadm
+/tmp/yadm clone --bootstrap https://github.com/codegoyf/dotfiles.git
 ```
+
+The throwaway `/tmp/yadm` is only used for the clone; bootstrap installs Homebrew, and the Brewfile installs a permanent `yadm`.
 
 Reopen your terminal when bootstrap finishes.
 
@@ -34,7 +39,8 @@ VSCode settings are synced via Settings Sync — not in this repo.
 2. Runs `brew bundle install --global` from `~/.Brewfile`
 3. Sets fish as the default shell (adds to `/etc/shells`, runs `chsh`)
 4. Runs `mise install` to install configured runtimes (Node, pnpm, etc.)
-5. Installs the `gh-poi` gh extension if missing
+5. Installs Claude Code (native installer) if missing
+6. Installs the `gh-poi` gh extension if missing
 
 ## Secrets
 

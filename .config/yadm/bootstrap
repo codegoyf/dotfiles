@@ -30,6 +30,14 @@ if command -v mise &>/dev/null; then
     mise install
 fi
 
+# Install Claude Code (native installer, auto-updates into ~/.local/bin)
+if ! command -v claude &>/dev/null && [[ ! -x "$HOME/.local/bin/claude" ]]; then
+    echo "==> Installing Claude Code..."
+    curl -fsSL https://claude.ai/install.sh | bash
+else
+    echo "Claude Code is already installed."
+fi
+
 # Install gh-poi if it is not already present
 if ! gh extension list | grep -q "gh-poi"; then
     echo "Installing gh-poi extension..."
