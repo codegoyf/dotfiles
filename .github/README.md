@@ -46,10 +46,28 @@ VSCode settings are synced via Settings Sync — not in this repo.
 
 Nothing in this repo contains secrets. Any machine-specific or sensitive values should be handled outside version control.
 
+## Apps to install manually
+
+These are installed with their official installers rather than Homebrew, so bootstrap doesn't install them:
+
+| App | Download | Notes |
+|-----|----------|-------|
+| [OrbStack](https://orbstack.dev) | orbstack.dev/download | Docker and Linux VMs. `config.fish` and `~/.ssh/config` include OrbStack's integration, which does nothing until it's installed |
+| [1Password](https://1password.com) | 1password.com/downloads/mac | |
+| [Google Chrome](https://www.google.com/chrome/) | google.com/chrome | |
+| [Claude](https://claude.ai/download) | claude.ai/download | Desktop app (Claude Code is installed by bootstrap) |
+| [Visual Studio Code](https://code.visualstudio.com) | code.visualstudio.com | Then sign into Settings Sync |
+| [Linear](https://linear.app/download) | linear.app/download | |
+| [Notion](https://www.notion.com/desktop) | notion.com/desktop | |
+| [Raycast](https://www.raycast.com) | raycast.com | Set the launcher hotkey on first run |
+| [Proton Mail](https://proton.me/mail/download) | proton.me/mail/download | |
+| Logic Pro | App Store | |
+
 ## Manual steps
 
 Things bootstrap doesn't cover:
 
+- Install the apps listed above
 - Generate a new SSH key and add it to GitHub
 - Sign into VSCode Settings Sync
-- App Store apps
+- Other App Store apps
