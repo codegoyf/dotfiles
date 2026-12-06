@@ -52,7 +52,6 @@ These are installed with their official installers rather than Homebrew, so boot
 
 | App | Download | Notes |
 |-----|----------|-------|
-| [OrbStack](https://orbstack.dev) | orbstack.dev/download | Docker and Linux VMs. `config.fish` and `~/.ssh/config` include OrbStack's integration, which does nothing until it's installed |
 | [1Password](https://1password.com) | 1password.com/downloads/mac | |
 | [Google Chrome](https://www.google.com/chrome/) | google.com/chrome | |
 | [Claude](https://claude.ai/download) | claude.ai/download | Desktop app (Claude Code is installed by bootstrap) |

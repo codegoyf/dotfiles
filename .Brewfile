@@ -22,3 +22,5 @@ brew "worktrunk"
 brew "zoxide"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
+# Replacement for Docker Desktop
+cask "orbstack"
